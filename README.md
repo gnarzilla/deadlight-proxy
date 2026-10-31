@@ -494,7 +494,8 @@ See [docs/EXTENDING.md](docs/EXTENDING.md) for details.
 
 - [blog.deadlight](https://github.com/gnarzilla/blog.deadlight) — Cloudflare Workers blog (<10 KB pages)
 - [deadmesh](https://github.com/gnarzilla/deadmesh) — Internet-over-LoRa gateway
-- [edge.deadlight](https://github.com/gnarzilla/edge.deadlight) — Unified edge platform
+- [deadvault](https://github.com/gnarzilla/deadvault) — Local Encrypted Credential Storage
+
 
 ## Documentation
 
